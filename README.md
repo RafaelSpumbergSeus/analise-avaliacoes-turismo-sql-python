@@ -8,7 +8,10 @@
 
 > **Contexto dos dados:** a base é uma massa de dados didática fornecida no projeto acadêmico. O script de origem contém registros e atualizações simuladas. Portanto, os resultados servem para demonstrar o pipeline e não representam avaliações reais nem permitem conclusões sobre bairros reais de São Paulo.
 
-## Prévia\n\n![Distribuição das avaliações por bairro](docs/score_distribution.png)\n\nO pipeline também gera o [mapa interativo](outputs/neighborhood_map.html), o [resumo em CSV](outputs/neighborhood_summary.csv) e o [relatório de qualidade](outputs/data_quality_report.json). O HTML do mapa pode ser baixado e aberto localmente no navegador.\n\n## Problema analítico
+## Prévia
+![Distribuição das avaliações por bairro](docs/score_distribution.png)
+
+O pipeline também gera o [mapa interativo](outputs/neighborhood_map.html), o [resumo em CSV](outputs/neighborhood_summary.csv) e o [relatório de qualidade](outputs/data_quality_report.json). O HTML do mapa pode ser baixado e aberto localmente no navegador.\n\n## Problema analítico
 
 A pergunta investigada é: **determinados bairros concentram avaliações mais altas dos pontos turísticos?**
 
@@ -59,7 +62,8 @@ src/cidade_alfa/visualization.py
 | RedisJSON | Persistência opcional do resumo analítico |
 | pytest | Testes automatizados das regras de qualidade e agregação |
 
-## Resultado da execução de referência\n\nCom a semente padrão (`2026`), a execução atual carregou **11.045 avaliações**; após validação, **10.991** foram mantidas e **54** removidas (13 notas ausentes e 41 notas negativas). A média das notas válidas foi **6,91** em 21 bairros com avaliações.\n\nA distribuição de avaliações é bastante desigual entre bairros. Por isso, o ranking por média deve ser lido como uma descrição da massa simulada, não como uma comparação estatística robusta. Por exemplo, alguns bairros têm dezenas de avaliações, enquanto outros têm milhares.\n\n## Indicadores
+## Resultado da execução de referência
+Com a semente padrão (`2026`), a execução atual carregou **11.045 avaliações**; após validação, **10.991** foram mantidas e **54** removidas (13 notas ausentes e 41 notas negativas). A média das notas válidas foi **6,91** em 21 bairros com avaliações.\n\nA distribuição de avaliações é bastante desigual entre bairros. Por isso, o ranking por média deve ser lido como uma descrição da massa simulada, não como uma comparação estatística robusta. Por exemplo, alguns bairros têm dezenas de avaliações, enquanto outros têm milhares.\n\n## Indicadores
 
 Por bairro, são calculados:
 - média das notas;
