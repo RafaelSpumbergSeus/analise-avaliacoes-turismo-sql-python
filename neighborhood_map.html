@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f93b7fbcf10ba21d7639d2715e31010c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f93b7fbcf10ba21d7639d2715e31010c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f93b7fbcf10ba21d7639d2715e31010c = L.map(
+                "map_f93b7fbcf10ba21d7639d2715e31010c",
+                {
+                    center: [-23.536517529039475, -46.624175684700674],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+
+            
+
+        
+    
+            var tile_layer_926f4b30daed88ec3c47469da3510651 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_926f4b30daed88ec3c47469da3510651.addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+            var circle_marker_5f973dd3956e50c68218fd2f0fd8f32f = L.circleMarker(
+                [-23.541, -46.629],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_57ff4b6f0cec00533988265ed7ff0148 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7672006703aa4a87bfc20bf1b678a8ab = $(`<div id="html_7672006703aa4a87bfc20bf1b678a8ab" style="width: 100.0%; height: 100.0%;"><b>Centro</b><br>Ranking: 1<br>Média: 9.16<br>Avaliações válidas: 45<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_57ff4b6f0cec00533988265ed7ff0148.setContent(html_7672006703aa4a87bfc20bf1b678a8ab);
+            
+        
+
+        circle_marker_5f973dd3956e50c68218fd2f0fd8f32f.bindPopup(popup_57ff4b6f0cec00533988265ed7ff0148)
+        ;
+
+        
+    
+    
+            circle_marker_5f973dd3956e50c68218fd2f0fd8f32f.bindTooltip(
+                `<div>
+                     Centro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e5a79511dabb69e8566804d2d4eaa06f = L.circleMarker(
+                [-23.3124, -46.413],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_e6e3112efe483687a6c24d16f9c5d9ca = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f5f384cc5dc3c03818a2b4b83fda0e8c = $(`<div id="html_f5f384cc5dc3c03818a2b4b83fda0e8c" style="width: 100.0%; height: 100.0%;"><b>Lapa</b><br>Ranking: 2<br>Média: 9.04<br>Avaliações válidas: 133<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_e6e3112efe483687a6c24d16f9c5d9ca.setContent(html_f5f384cc5dc3c03818a2b4b83fda0e8c);
+            
+        
+
+        circle_marker_e5a79511dabb69e8566804d2d4eaa06f.bindPopup(popup_e6e3112efe483687a6c24d16f9c5d9ca)
+        ;
+
+        
+    
+    
+            circle_marker_e5a79511dabb69e8566804d2d4eaa06f.bindTooltip(
+                `<div>
+                     Lapa
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e1bdc5c64a9d2d71374aa21e220ca50f = L.circleMarker(
+                [-23.61, -46.7],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_dd316b35dd72d217aad487bdf6435e3c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bbbd55d94e363c5412a29615219cb5a6 = $(`<div id="html_bbbd55d94e363c5412a29615219cb5a6" style="width: 100.0%; height: 100.0%;"><b>Brooklin</b><br>Ranking: 3<br>Média: 9.02<br>Avaliações válidas: 60<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_dd316b35dd72d217aad487bdf6435e3c.setContent(html_bbbd55d94e363c5412a29615219cb5a6);
+            
+        
+
+        circle_marker_e1bdc5c64a9d2d71374aa21e220ca50f.bindPopup(popup_dd316b35dd72d217aad487bdf6435e3c)
+        ;
+
+        
+    
+    
+            circle_marker_e1bdc5c64a9d2d71374aa21e220ca50f.bindTooltip(
+                `<div>
+                     Brooklin
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_55f7915ac8c78fa16a6f3418df6a2af8 = L.circleMarker(
+                [-23.507, -46.637],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_e0c7a97c5432183c874ec3e223692b9c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e608d879d657cc6a2976f7720e5878f2 = $(`<div id="html_e608d879d657cc6a2976f7720e5878f2" style="width: 100.0%; height: 100.0%;"><b>Santana</b><br>Ranking: 4<br>Média: 8.99<br>Avaliações válidas: 90<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_e0c7a97c5432183c874ec3e223692b9c.setContent(html_e608d879d657cc6a2976f7720e5878f2);
+            
+        
+
+        circle_marker_55f7915ac8c78fa16a6f3418df6a2af8.bindPopup(popup_e0c7a97c5432183c874ec3e223692b9c)
+        ;
+
+        
+    
+    
+            circle_marker_55f7915ac8c78fa16a6f3418df6a2af8.bindTooltip(
+                `<div>
+                     Santana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_12ba9896e1bd9d903b4056098c8e34b2 = L.circleMarker(
+                [-23.3347, -46.3915],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_353e91b10f152138689c8e03ee4ed910 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0b42dfd82f75695716bf0a46828c9dde = $(`<div id="html_0b42dfd82f75695716bf0a46828c9dde" style="width: 100.0%; height: 100.0%;"><b>Cerqueira Cesar</b><br>Ranking: 5<br>Média: 8.98<br>Avaliações válidas: 101<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_353e91b10f152138689c8e03ee4ed910.setContent(html_0b42dfd82f75695716bf0a46828c9dde);
+            
+        
+
+        circle_marker_12ba9896e1bd9d903b4056098c8e34b2.bindPopup(popup_353e91b10f152138689c8e03ee4ed910)
+        ;
+
+        
+    
+    
+            circle_marker_12ba9896e1bd9d903b4056098c8e34b2.bindTooltip(
+                `<div>
+                     Cerqueira Cesar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_88ef1e0c9a6b2acda971f05420f4d995 = L.circleMarker(
+                [-23.587415999999997, -46.657634],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_aa5c6c5b6ec49fdf933c7ea7ad0cb735 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_998becaab51286840f47aac223b5e607 = $(`<div id="html_998becaab51286840f47aac223b5e607" style="width: 100.0%; height: 100.0%;"><b>Vila Mariana</b><br>Ranking: 6<br>Média: 8.96<br>Avaliações válidas: 2892<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_aa5c6c5b6ec49fdf933c7ea7ad0cb735.setContent(html_998becaab51286840f47aac223b5e607);
+            
+        
+
+        circle_marker_88ef1e0c9a6b2acda971f05420f4d995.bindPopup(popup_aa5c6c5b6ec49fdf933c7ea7ad0cb735)
+        ;
+
+        
+    
+    
+            circle_marker_88ef1e0c9a6b2acda971f05420f4d995.bindTooltip(
+                `<div>
+                     Vila Mariana
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8090eb13b494d24cd7ffa85809785b82 = L.circleMarker(
+                [-23.55, -46.633],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_af7f2b320d3f5b5022105e76349de4b8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60c1954e036fe8295a0ae6b5a5046117 = $(`<div id="html_60c1954e036fe8295a0ae6b5a5046117" style="width: 100.0%; height: 100.0%;"><b>Se</b><br>Ranking: 7<br>Média: 8.96<br>Avaliações válidas: 81<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_af7f2b320d3f5b5022105e76349de4b8.setContent(html_60c1954e036fe8295a0ae6b5a5046117);
+            
+        
+
+        circle_marker_8090eb13b494d24cd7ffa85809785b82.bindPopup(popup_af7f2b320d3f5b5022105e76349de4b8)
+        ;
+
+        
+    
+    
+            circle_marker_8090eb13b494d24cd7ffa85809785b82.bindTooltip(
+                `<div>
+                     Se
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a6be481be57b3a877140c5572543d897 = L.circleMarker(
+                [-23.56, -46.6],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_fc0f4a4e28bbbcf1b42bd68a69efa131 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f8059bccac5de6e43b695387b6530ab0 = $(`<div id="html_f8059bccac5de6e43b695387b6530ab0" style="width: 100.0%; height: 100.0%;"><b>Mooca</b><br>Ranking: 8<br>Média: 8.89<br>Avaliações válidas: 110<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_fc0f4a4e28bbbcf1b42bd68a69efa131.setContent(html_f8059bccac5de6e43b695387b6530ab0);
+            
+        
+
+        circle_marker_a6be481be57b3a877140c5572543d897.bindPopup(popup_fc0f4a4e28bbbcf1b42bd68a69efa131)
+        ;
+
+        
+    
+    
+            circle_marker_a6be481be57b3a877140c5572543d897.bindTooltip(
+                `<div>
+                     Mooca
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_006dc05fefd34f1e08296e393cce4ff6 = L.circleMarker(
+                [-23.5072, -46.70664],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_945c8a091df3b03d454073b0d8c3a377 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4c6fc9f60a79c8e200a4f1a4f0470852 = $(`<div id="html_4c6fc9f60a79c8e200a4f1a4f0470852" style="width: 100.0%; height: 100.0%;"><b>Pinheiros</b><br>Ranking: 9<br>Média: 8.77<br>Avaliações válidas: 175<br>Pontos turísticos: 2<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_945c8a091df3b03d454073b0d8c3a377.setContent(html_4c6fc9f60a79c8e200a4f1a4f0470852);
+            
+        
+
+        circle_marker_006dc05fefd34f1e08296e393cce4ff6.bindPopup(popup_945c8a091df3b03d454073b0d8c3a377)
+        ;
+
+        
+    
+    
+            circle_marker_006dc05fefd34f1e08296e393cce4ff6.bindTooltip(
+                `<div>
+                     Pinheiros
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e50a52ccff996fde14a7c8eb0479bac5 = L.circleMarker(
+                [-23.61, -46.665],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_42e901a47da9e2cecb62f0410ebf2946 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a55d030c97c71b2d3eb7bfbfe67dceff = $(`<div id="html_a55d030c97c71b2d3eb7bfbfe67dceff" style="width: 100.0%; height: 100.0%;"><b>Moema</b><br>Ranking: 10<br>Média: 8.62<br>Avaliações válidas: 124<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_42e901a47da9e2cecb62f0410ebf2946.setContent(html_a55d030c97c71b2d3eb7bfbfe67dceff);
+            
+        
+
+        circle_marker_e50a52ccff996fde14a7c8eb0479bac5.bindPopup(popup_42e901a47da9e2cecb62f0410ebf2946)
+        ;
+
+        
+    
+    
+            circle_marker_e50a52ccff996fde14a7c8eb0479bac5.bindTooltip(
+                `<div>
+                     Moema
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d681ab78605c524483eb4e7e6cb8dd13 = L.circleMarker(
+                [-23.623, -46.699],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_9c28f52fa8e4db382edc5240a8d66332 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_49b415c8d2c7a72990d058828ac4a632 = $(`<div id="html_49b415c8d2c7a72990d058828ac4a632" style="width: 100.0%; height: 100.0%;"><b>Morumbi</b><br>Ranking: 11<br>Média: 8.54<br>Avaliações válidas: 97<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_9c28f52fa8e4db382edc5240a8d66332.setContent(html_49b415c8d2c7a72990d058828ac4a632);
+            
+        
+
+        circle_marker_d681ab78605c524483eb4e7e6cb8dd13.bindPopup(popup_9c28f52fa8e4db382edc5240a8d66332)
+        ;
+
+        
+    
+    
+            circle_marker_d681ab78605c524483eb4e7e6cb8dd13.bindTooltip(
+                `<div>
+                     Morumbi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44f9a9ac136806eabbba373b24077619 = L.circleMarker(
+                [-23.595, -46.689],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_ff262f6d91bce5c065db5d1315f55f11 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9f8b05c67643bb39d843d91c4201c3ee = $(`<div id="html_9f8b05c67643bb39d843d91c4201c3ee" style="width: 100.0%; height: 100.0%;"><b>Vila Olimpia</b><br>Ranking: 12<br>Média: 8.44<br>Avaliações válidas: 61<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_ff262f6d91bce5c065db5d1315f55f11.setContent(html_9f8b05c67643bb39d843d91c4201c3ee);
+            
+        
+
+        circle_marker_44f9a9ac136806eabbba373b24077619.bindPopup(popup_ff262f6d91bce5c065db5d1315f55f11)
+        ;
+
+        
+    
+    
+            circle_marker_44f9a9ac136806eabbba373b24077619.bindTooltip(
+                `<div>
+                     Vila Olimpia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_943fb5957e8e20d318a11c18411d9a1e = L.circleMarker(
+                [-23.559, -46.73],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_6282728eba66dcabacbb79a891a883dc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9e321d679ae18b77237820e9de753b8c = $(`<div id="html_9e321d679ae18b77237820e9de753b8c" style="width: 100.0%; height: 100.0%;"><b>Butanta</b><br>Ranking: 13<br>Média: 8.38<br>Avaliações válidas: 48<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_6282728eba66dcabacbb79a891a883dc.setContent(html_9e321d679ae18b77237820e9de753b8c);
+            
+        
+
+        circle_marker_943fb5957e8e20d318a11c18411d9a1e.bindPopup(popup_6282728eba66dcabacbb79a891a883dc)
+        ;
+
+        
+    
+    
+            circle_marker_943fb5957e8e20d318a11c18411d9a1e.bindTooltip(
+                `<div>
+                     Butanta
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_715057eb8a2dabcd7dd81d4453cd85e5 = L.circleMarker(
+                [-23.460156157534247, -46.4774158630137],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_be096311384501e89a36e10e0d0f7fe8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7987e90f5501ced612aad859021675fb = $(`<div id="html_7987e90f5501ced612aad859021675fb" style="width: 100.0%; height: 100.0%;"><b>Ipiranga</b><br>Ranking: 14<br>Média: 7.20<br>Avaliações válidas: 146<br>Pontos turísticos: 2<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_be096311384501e89a36e10e0d0f7fe8.setContent(html_7987e90f5501ced612aad859021675fb);
+            
+        
+
+        circle_marker_715057eb8a2dabcd7dd81d4453cd85e5.bindPopup(popup_be096311384501e89a36e10e0d0f7fe8)
+        ;
+
+        
+    
+    
+            circle_marker_715057eb8a2dabcd7dd81d4453cd85e5.bindTooltip(
+                `<div>
+                     Ipiranga
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_15516f2cbfceafc3bf41ca0c2306b174 = L.circleMarker(
+                [-23.553, -46.65500000000001],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_f1fe0164134cb3c3854153ded332e690 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b648d79f787f0ed3686c146836ac999c = $(`<div id="html_b648d79f787f0ed3686c146836ac999c" style="width: 100.0%; height: 100.0%;"><b>Consolacao</b><br>Ranking: 15<br>Média: 6.91<br>Avaliações válidas: 112<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_f1fe0164134cb3c3854153ded332e690.setContent(html_b648d79f787f0ed3686c146836ac999c);
+            
+        
+
+        circle_marker_15516f2cbfceafc3bf41ca0c2306b174.bindPopup(popup_f1fe0164134cb3c3854153ded332e690)
+        ;
+
+        
+    
+    
+            circle_marker_15516f2cbfceafc3bf41ca0c2306b174.bindTooltip(
+                `<div>
+                     Consolacao
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_994331c34f008404f6d6577575436356 = L.circleMarker(
+                [-23.554999999999996, -46.635],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_548fd8e1a08c016a33e7fbd020377a6e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cea23743f1241a1950c3a0afc07de08e = $(`<div id="html_cea23743f1241a1950c3a0afc07de08e" style="width: 100.0%; height: 100.0%;"><b>Liberdade</b><br>Ranking: 16<br>Média: 6.89<br>Avaliações válidas: 96<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_548fd8e1a08c016a33e7fbd020377a6e.setContent(html_cea23743f1241a1950c3a0afc07de08e);
+            
+        
+
+        circle_marker_994331c34f008404f6d6577575436356.bindPopup(popup_548fd8e1a08c016a33e7fbd020377a6e)
+        ;
+
+        
+    
+    
+            circle_marker_994331c34f008404f6d6577575436356.bindTooltip(
+                `<div>
+                     Liberdade
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2695f4096b45b736d12390d951d52a45 = L.circleMarker(
+                [-23.542, -46.61],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_9a05a61577f930fc5be6053325251a5a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a3283997b2070a73d06b4d3876056f27 = $(`<div id="html_a3283997b2070a73d06b4d3876056f27" style="width: 100.0%; height: 100.0%;"><b>Bras</b><br>Ranking: 17<br>Média: 6.69<br>Avaliações válidas: 36<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_9a05a61577f930fc5be6053325251a5a.setContent(html_a3283997b2070a73d06b4d3876056f27);
+            
+        
+
+        circle_marker_2695f4096b45b736d12390d951d52a45.bindPopup(popup_9a05a61577f930fc5be6053325251a5a)
+        ;
+
+        
+    
+    
+            circle_marker_2695f4096b45b736d12390d951d52a45.bindTooltip(
+                `<div>
+                     Bras
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6636481add09aad33649820a75b1deee = L.circleMarker(
+                [-23.56299595229469, -46.65649951570048],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_da0f039d3ce61fdae0071c0623a93c9b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1b0715eb9397415c0749c467d763d3e9 = $(`<div id="html_1b0715eb9397415c0749c467d763d3e9" style="width: 100.0%; height: 100.0%;"><b>Bela Vista</b><br>Ranking: 18<br>Média: 5.92<br>Avaliações válidas: 3312<br>Pontos turísticos: 5<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_da0f039d3ce61fdae0071c0623a93c9b.setContent(html_1b0715eb9397415c0749c467d763d3e9);
+            
+        
+
+        circle_marker_6636481add09aad33649820a75b1deee.bindPopup(popup_da0f039d3ce61fdae0071c0623a93c9b)
+        ;
+
+        
+    
+    
+            circle_marker_6636481add09aad33649820a75b1deee.bindTooltip(
+                `<div>
+                     Bela Vista
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_53a73a9cd676a6a688b9100fa3651c45 = L.circleMarker(
+                [-23.54, -46.575],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_05c48d4647a6f5ede970691550f2cfc1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9ee4816978c5083268e8701966dddc2c = $(`<div id="html_9ee4816978c5083268e8701966dddc2c" style="width: 100.0%; height: 100.0%;"><b>Tatuape</b><br>Ranking: 19<br>Média: 5.50<br>Avaliações válidas: 119<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_05c48d4647a6f5ede970691550f2cfc1.setContent(html_9ee4816978c5083268e8701966dddc2c);
+            
+        
+
+        circle_marker_53a73a9cd676a6a688b9100fa3651c45.bindPopup(popup_05c48d4647a6f5ede970691550f2cfc1)
+        ;
+
+        
+    
+    
+            circle_marker_53a73a9cd676a6a688b9100fa3651c45.bindTooltip(
+                `<div>
+                     Tatuape
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_afbf26131709e49610b3c0bb4c0a45c2 = L.circleMarker(
+                [-23.527, -46.678000000000004],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_7b4ead34e12edef7b47eecb54df62e27 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6bc21b4eaa8b52f09613f594236ff647 = $(`<div id="html_6bc21b4eaa8b52f09613f594236ff647" style="width: 100.0%; height: 100.0%;"><b>Perdizes</b><br>Ranking: 20<br>Média: 5.42<br>Avaliações válidas: 3081<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_7b4ead34e12edef7b47eecb54df62e27.setContent(html_6bc21b4eaa8b52f09613f594236ff647);
+            
+        
+
+        circle_marker_afbf26131709e49610b3c0bb4c0a45c2.bindPopup(popup_7b4ead34e12edef7b47eecb54df62e27)
+        ;
+
+        
+    
+    
+            circle_marker_afbf26131709e49610b3c0bb4c0a45c2.bindTooltip(
+                `<div>
+                     Perdizes
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b2d8f86ea54f284f539641e3f236a336 = L.circleMarker(
+                [-23.63, -46.67],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.75, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_f93b7fbcf10ba21d7639d2715e31010c);
+        
+    
+        var popup_0ed77bc99715f853ac271ade5456f653 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f67fa7db7603836625a2735fa64f5272 = $(`<div id="html_f67fa7db7603836625a2735fa64f5272" style="width: 100.0%; height: 100.0%;"><b>Campo Belo</b><br>Ranking: 21<br>Média: 5.17<br>Avaliações válidas: 72<br>Pontos turísticos: 1<br>Localização: centróide aproximado dos pontos</div>`)[0];
+                popup_0ed77bc99715f853ac271ade5456f653.setContent(html_f67fa7db7603836625a2735fa64f5272);
+            
+        
+
+        circle_marker_b2d8f86ea54f284f539641e3f236a336.bindPopup(popup_0ed77bc99715f853ac271ade5456f653)
+        ;
+
+        
+    
+    
+            circle_marker_b2d8f86ea54f284f539641e3f236a336.bindTooltip(
+                `<div>
+                     Campo Belo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

@@ -1,0 +1,12 @@
+{
+  "rows_received": 11045,
+  "rows_retained": 10991,
+  "rows_removed": 54,
+  "missing_scores": 13,
+  "negative_scores": 41,
+  "scores_above_10": 0,
+  "invalid_dates": 0,
+  "invalid_coordinates": 0,
+  "duplicate_evaluation_ids": 0,
+  "score_valid_range": "0–10"
+}
